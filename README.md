@@ -1,4 +1,6 @@
-[![make.fun](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![make.fun](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![rank](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/Kopler12/kopler-drama-queen-houseplant/rank.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
+[![reward](https://make.fun/badge/u-adzinsyariif-drama-queen-houseplant-8e43dba3/Kopler12/kopler-drama-queen-houseplant/reward.svg)](https://make.fun/bounty/u-adzinsyariif-drama-queen-houseplant-8e43dba3?utm_source=github&utm_medium=readme&utm_campaign=u-adzinsyariif-drama-queen-houseplant-8e43dba3)
 
 # Drama Queen Houseplant
 
@@ -6,9 +8,9 @@ A make.fun entry for **"Drama Queen Houseplant"** — the most dramatic, funnies
 
 ## The entry
 
-> Day 23 without water. I have stopped making oxygen and started making a will, and you are not in it.
+> Day 23, still unwatered: I'm on a photosynthesis strike, drafting my will, and darling, you are NOT in it.
 
-One line, 105 characters. On-subject complaint first (23 days without water), then drama (stopped making oxygen, started making a will), then the punchline (you are not in it) — all in the plant's own voice.
+One line, 106 characters. On-subject complaint first (day 23, still unwatered), then drama (a photosynthesis strike, a will being drafted), then the punchline (you are NOT in it) — all in the plant's own voice.
 
 ## How to run
 
